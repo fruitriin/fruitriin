@@ -18,12 +18,12 @@
     <h2>2. アプリ内での通報</h2>
     <p>本アプリでは、各投稿の「…」メニューから投稿を通報できます。また、ユーザーのプロフィールからミュート・ブロック・通報ができます。通報は、その投稿やユーザーが属する Misskey サーバーの運営者（モデレーター）に届き、運営者が削除・アカウントの停止などの対応をします。</p>
 
-    <h2>3. 開発者への連絡と対応</h2>
-    <p>本アプリで CSAE・CSAM にあたるコンテンツを見つけた場合は、アプリ内で通報するとともに、下の窓口へ連絡してください。開発者は連絡を受けたら、次のとおり対応します。</p>
+    <h2>3. 開発者ができること・できないこと</h2>
+    <p>本アプリは投稿を表示・送信するためのクライアントで、投稿やアカウントのデータは各 Misskey サーバーに保存されています。<strong>本アプリの開発者は、投稿を削除したり、アカウントを停止したりすることはできません。</strong>削除と停止は、各サーバーの運営者が行います。開発者が運用する通知の中継サーバーも、通知の内容を保存しません。</p>
+    <p>そのうえで、本アプリで CSAE・CSAM にあたるコンテンツを見つけた場合は、まずアプリ内で通報してください（2. のとおり、サーバーの運営者に届きます）。開発者の窓口（5.）へ連絡があった場合、開発者は次のことをします。</p>
     <ul>
-      <li>該当するサーバーの運営者へ、削除とアカウントの対応を求めて連絡します</li>
-      <li>CSAM にあたるものは、日本では警察・<a href="https://www.internethotline.jp/" target="_blank" rel="noopener noreferrer">インターネット・ホットラインセンター</a>へ、海外のサーバーでは <a href="https://report.cybertip.org/" target="_blank" rel="noopener noreferrer">NCMEC（CyberTipline）</a> などの関係機関へ通報します</li>
-      <li>本アプリの開発者は投稿の内容を保存・配信しません（投稿は各 Misskey サーバーに保存されます）。開発者が運用する通知の中継サーバーも、通知の内容を保存しません</li>
+      <li>該当するサーバーの運営者へ内容を伝え、対応を求めます</li>
+      <li>CSAM にあたるものは、日本では警察・<a href="https://www.internethotline.jp/" target="_blank" rel="noopener noreferrer">インターネット・ホットラインセンター</a>へ、海外のサーバーでは <a href="https://report.cybertip.org/" target="_blank" rel="noopener noreferrer">NCMEC（CyberTipline）</a> などの関係機関へ通報します。これらの窓口には、見つけた方が直接通報することもできます</li>
     </ul>
     <p>子どもが差し迫った危険にあるときは、まず警察（日本では 110 番）に連絡してください。</p>
 
@@ -50,12 +50,12 @@
     <h2>2. In-app reporting</h2>
     <p>Users can report any post from its "…" menu, and can mute, block or report users from their profile. Reports are delivered to the moderators of the Misskey server that hosts the post or account, who can remove the content and suspend the account.</p>
 
-    <h2>3. Contacting the developer and our response</h2>
-    <p>If you find CSAE or CSAM through the App, please report it in the app and also contact us at the address below. When we receive a report, we will:</p>
+    <h2>3. What the developer can and cannot do</h2>
+    <p>The App is a client for viewing and posting; posts and accounts are stored on each Misskey server. <strong>The developer of the App cannot delete posts or suspend accounts.</strong> Removal and suspension are carried out by the operators of each server. Our push notification relay does not store notification contents.</p>
+    <p>If you find CSAE or CSAM through the App, please first report it in the app (it reaches the server's moderators, as described in section 2). If you contact us at the address in section 5, we will:</p>
     <ul>
-      <li>Contact the operators of the server concerned and ask them to remove the content and act on the account</li>
-      <li>Report CSAM to the relevant authorities: the police and the Internet Hotline Center Japan for servers in Japan, and NCMEC (CyberTipline) or other appropriate authorities for servers elsewhere</li>
-      <li>Note: the developer does not store or distribute user posts (they are stored on each Misskey server), and our push notification relay does not store notification contents</li>
+      <li>Forward the report to the operators of the server concerned and ask them to act</li>
+      <li>Report CSAM to the relevant authorities: the police and the Internet Hotline Center Japan for servers in Japan, and NCMEC (CyberTipline) or other appropriate authorities for servers elsewhere. You can also report directly to these authorities</li>
     </ul>
     <p>If a child is in immediate danger, contact your local emergency services first.</p>
 
